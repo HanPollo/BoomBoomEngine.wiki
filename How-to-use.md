@@ -1,0 +1,22 @@
+Open main.exe in the BoomBoomEngine/build/Examples/Debug directory. 
+
+(May be Release instead of Debug if build was done with release)
+
+![Main](https://i.ibb.co/2cmV8qK/Capture.png).
+
+### Camera:
+Use WASD and Mouse to move camera freely.
+
+You can also fix camera with keyboard key C.
+
+If C didn't work try again (it's a bug that will be fixed).
+
+### Cursor:
+You can see a little cursor in the middle of the guitar tracks.
+
+With the arrow keys you can move the cursor to the place where you want to add a new note in that song.
+
+Notice you can only add notes to the 5 default note positions in the tracks this is so each note will know which track it should use to move.
+
+### Adding Notes: (Not working yet)
+You can add notes to where the cursor is with the spacebar.
