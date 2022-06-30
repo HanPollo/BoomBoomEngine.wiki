@@ -2,7 +2,7 @@ Open main.exe in the BoomBoomEngine/build/Examples/Debug directory.
 
 (May be Release instead of Debug if build was done with release)
 
-![Main](https://i.ibb.co/2cmV8qK/Capture.png).
+![Main](https://user-images.githubusercontent.com/49927282/176779076-6425ff33-fef6-44d9-a2df-1c4d03a8919a.PNG)
 
 ### Camera:
 Use WASD and Mouse to move camera freely.
