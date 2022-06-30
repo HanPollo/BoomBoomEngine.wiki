@@ -1,4 +1,4 @@
-clone the repository to desired folder:
+Clone the repository to desired folder:
 ```
 git clone https://github.com/HanPollo/BoomBoomEngine.git
 ```
