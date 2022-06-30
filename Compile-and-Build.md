@@ -1,4 +1,3 @@
-# Compilation
 clone the hito-3 branch to desired folder:
 ```
 git clone --single-branch --branch hito-3 https://github.com/HanPollo/BoomBoomEngine.git
