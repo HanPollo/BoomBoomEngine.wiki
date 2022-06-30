@@ -1,6 +1,6 @@
-clone the hito-3 branch to desired folder:
+clone the repository to desired folder:
 ```
-git clone --single-branch --branch hito-3 https://github.com/HanPollo/BoomBoomEngine.git
+git clone https://github.com/HanPollo/BoomBoomEngine.git
 ```
 Once downloaded open BoomBoomEngine folder with Visual Studio or with a terminal that suports cmake commands
 
