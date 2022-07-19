@@ -18,5 +18,13 @@ With the arrow keys you can move the cursor to the place where you want to add a
 
 Notice you can only add notes to the 5 default note positions in the tracks this is so each note will know which track it should use to move.
 
-### Adding Notes: (Not working yet)
+### Adding Notes:
 You can add notes to where the cursor is with the spacebar.
+
+### Save the song:
+Press Q to save the song
+The song will be saved in `Songs/default/data.song`.
+Then with the `loadSong.exe` program you can load the default song created and continue editting it.
+
+### Playing the song:
+You can play the default song in the `playSong.exe` program in the same directory as the other exe files.
