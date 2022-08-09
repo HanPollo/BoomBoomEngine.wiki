@@ -6,4 +6,5 @@ Here you can find All information on Boom Boom Engine.
 
 ## Diagrams and checklists:
 ### [[Runtime Arch|https://github.com/HanPollo/BoomBoomEngine/wiki/Runtime-Arch-Highlited]]
+### [[Runtime Arch|https://github.com/HanPollo/BoomBoomEngine/wiki/Runtime-Arch-Highlited]]
 
