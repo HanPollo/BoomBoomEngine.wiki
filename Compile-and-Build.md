@@ -18,6 +18,6 @@ This will also build all 3rd party Libraries which are used.
 
 Back in terminal make sure you are on BoomBoomEngine/build and run the following code to see demo:
 ```
-cd Examples/Debug
+cd Engine/Debug
 ./main.exe
 ```
