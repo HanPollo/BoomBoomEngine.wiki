@@ -39,4 +39,7 @@ When a note passes through the controller you can press that key (Z, X, C, V or 
 With the P key you can pause the game. And anytime in Play mode or Pause mode you can go back to Edit mode with the F1 key.
 
 In Pause you can press R to reset the song.
+### Change Background:
+To change a songs background you can add a folder with the backgrounds name to the `Resources/Stage` directory and in that folder add 6 images (with the correct sizes so a skybox is highly recomended if not necesary) with the names posx, posy, posz, negx, negy, negz representing the 3 axes (X, Y, Z) and a positive and negative side.
 
+After you did this back on the `Songs` directory you can access the `data.song` file and edit the first line to say the stage name (the folder created name). 2 Stages are included (Yokohama which is the default and San Francisco).
