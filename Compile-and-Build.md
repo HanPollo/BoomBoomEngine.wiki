@@ -16,7 +16,7 @@ cmake --build .  //Or alternatevily Open BoomBoomEngine/build/BoomBoom.sln with 
 This will throw some errors which can be ignored since they are for the next iteration's Audio Engine (not implemented yet).
 This will also build all 3rd party Libraries which are used.
 
-Back in terminal make sure you are on BoomBoomEngine/build and run the following code to see demo:
+Back in terminal make sure you are on BoomBoomEngine/build and run the following code to execute the engine:
 ```
 cd Engine/Debug
 ./main.exe
